@@ -2,19 +2,17 @@
 
 Here's the full list of planned integrations. Some may not be possible but they're on the list awaiting further research.
 
-- Apple Music: last song/album/artist listened to.
-- Steam: current game being played.
 - Spotify: last song/album/artist listened to.
-- Retroachievements: score and recent achievements.
 - Playstation Trophies: Current game being played, trophy count, recent trophies.
 - XBOX: Current game being played, achievements, gamerscore.
+- Nintendo Switch (maybe)
+- Runescape
 - Riot Games
 - Board Game Geek
 - Clash Royale
 - Call of Duty
 - Player Unknown's Battlegrounds (PUBG)
 - Bungie
-- Runescape
 - Strava
 - Apple Health
 - Eve Online
@@ -23,6 +21,7 @@ Here's the full list of planned integrations. Some may not be possible but they'
 - Chess.com
 - Storygraph
 - Apple Books
+- Apple Podcasts
 - Kobo
 - Github
 - Google Fit
