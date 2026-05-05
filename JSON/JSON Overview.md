@@ -95,7 +95,7 @@ Below is an example of a complete JSON return with all providers enabled
         "TotalAchievements": 33,
         "Beaten": true,
         "Mastered": false,
-        "PlaytimeMinutes": 645
+        "PlaytimeSeconds": 645
       }
     ],
     "Information": {

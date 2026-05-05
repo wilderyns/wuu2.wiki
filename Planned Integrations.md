@@ -29,6 +29,7 @@ Here's the full list of planned integrations. Some may not be possible but they'
 ## Planned Additional Features 
 - Battle.net (World of Warcraft): Return last played character on the account as opposed to a predefined character.
 - Battle.net (World of Warcraft): Return additional information like gold amount, achievements, pvp bracket, and mythic+ score
+- Trakt integration pulling images from tvdb or othersuch provider to get a logo and artwork
 
 ## Impossible Integrations
 - Hearthstone: Battle.net does not expose an API for hearthstone. Also looked to see if any deck trackers have an API that could be utilised. They do not.
